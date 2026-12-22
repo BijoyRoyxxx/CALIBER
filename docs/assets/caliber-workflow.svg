@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" role="img" aria-labelledby="title">
+<title id="title">Caliber workflow: Discover, Compare, Procure, Operate</title>
+<defs><linearGradient id="line"><stop stop-color="#8e6440"/><stop offset="1" stop-color="#d1ae85"/></linearGradient><style>
+text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:12 10;animation:dash 2s linear infinite}@keyframes dash{to{stroke-dashoffset:-44}}.dot{animation:blink 2s ease-in-out infinite}@keyframes blink{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.flow,.dot{animation:none}}
+</style></defs>
+<rect width="1200" height="154" rx="22" fill="#f5f0e8" stroke="#d9cdbd"/>
+<path class="flow" d="M145 76H1055" fill="none" stroke="url(#line)" stroke-width="3"/>
+<g text-anchor="middle"><g transform="translate(145 76)"><circle r="25" fill="#29241e"/><text y="6" fill="#f5f0e8" font-size="17" font-weight="700">01</text></g><text x="145" y="126" fill="#29241e" font-size="14" font-weight="700">DISCOVER</text>
+<g transform="translate(448 76)"><circle r="25" fill="#29241e"/><text y="6" fill="#f5f0e8" font-size="17" font-weight="700">02</text></g><text x="448" y="126" fill="#29241e" font-size="14" font-weight="700">COMPARE</text>
+<g transform="translate(752 76)"><circle r="25" fill="#29241e"/><text y="6" fill="#f5f0e8" font-size="17" font-weight="700">03</text></g><text x="752" y="126" fill="#29241e" font-size="14" font-weight="700">PROCURE</text>
+<g transform="translate(1055 76)"><circle class="dot" r="25" fill="#805a39"/><text y="6" fill="#fffaf4" font-size="17" font-weight="700">04</text></g><text x="1055" y="126" fill="#29241e" font-size="14" font-weight="700">OPERATE</text></g>
+</svg>

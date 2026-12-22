@@ -1,10 +1,25 @@
 # CALIBER
 
+<p align="center">
+  <img src="docs/assets/caliber-banner.svg" alt="Caliber industrial sourcing network: find the right part and move procurement forward" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://caliber-com.onrender.com/"><img alt="Live app" src="https://img.shields.io/badge/Live%20App-Open%20Caliber-2f5d4a?style=for-the-badge" /></a>
+  <a href="https://caliber-api-3ngj.onrender.com/api/health"><img alt="API health endpoint" src="https://img.shields.io/badge/API-Health%20Check-805a39?style=for-the-badge" /></a>
+  <img alt="React 19" src="https://img.shields.io/badge/React-19-20232a?style=for-the-badge&logo=react" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi" />
+</p>
+
 **Industrial sourcing, spare-parts discovery, and procurement operations.**
 
 [Open the live app](https://caliber-com.onrender.com/) · [Backend health](https://caliber-api-3ngj.onrender.com/api/health) · [Deployment guide](docs/DEPLOYMENT.md)
 
 Caliber helps industrial buyers identify parts, discover suppliers, compare quotations, and coordinate procurement and maintenance workflows. Its discovery tools support natural-language, MPN, image, and OCR-assisted input. Matching combines normalized specifications with deterministic compatibility checks and explainable ranking; AI assists discovery but does not approve engineering compatibility.
+
+<p align="center">
+  <img src="docs/assets/caliber-workflow.svg" alt="Caliber workflow: discover parts, compare supplier quotes, procure, and operate" width="100%" />
+</p>
 
 ## Product areas
 
