@@ -1,4 +1,8 @@
-# PartBridge.io
+# Caliber — Industrial Sourcing
+
+**Live application:** [https://caliber-com.onrender.com/](https://caliber-com.onrender.com/)
+
+**Backend health:** [https://caliber-api-3ngj.onrender.com/api/health](https://caliber-api-3ngj.onrender.com/api/health)
 
 Deployment instructions are available in the [deployment guide](docs/DEPLOYMENT.md).
 The [production plan](docs/PRODUCTION_PLAN.md) covers hosting, rollout and cost estimates.
